@@ -1,0 +1,21 @@
+{
+  "name": "fosterhandoff-homepage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/build-routes.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5",
+    "@fontsource/instrument-serif": "^5",
+    "gsap": "^3",
+    "lenis": "^1"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "vite": "^7"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "platform": "Platform",
+  "platform/transition-record": "Transition Record",
+  "platform/school-continuity": "School Continuity",
+  "platform/handoff-tasks": "Handoff Tasks",
+  "platform/continuity-review": "Continuity Review",
+  "use-cases": "Use cases",
+  "demo": "School Continuity demo",
+  "demo/buyer-account": "Fictional buyer account",
+  "pilot": "Pilot & pricing",
+  "about": "About",
+  "contact": "Contact & pilot intake",
+  "trust": "Data & governance",
+  "privacy": "Demo privacy",
+  "terms": "Preview terms",
+  "sources": "Research & sources",
+  "sign-in": "Sign in"
+}

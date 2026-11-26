@@ -1,0 +1,107 @@
+{
+  "record_id": "FH-104",
+  "module": "School Continuity",
+  "demo_label": "DEMO · SIMULATED DATA",
+  "fixture_version": "1.0",
+  "case_timezone": "America/Chicago",
+  "organization": "Cedar Vale Care Services",
+  "school_partner": "Alderbank School",
+  "placement_status": "Approved",
+  "placement_approved_on": "2026-11-16",
+  "handoff_status": "Open",
+  "sources": [
+    {
+      "reference": "PLC-104@2",
+      "id": "PLC-104",
+      "version": 2,
+      "date": "2026-11-16",
+      "type": "Agency placement-change record",
+      "excerpt": "Placement change approved. Continue the existing school plan. Follow up on transport responsibility."
+    },
+    {
+      "reference": "LIA-026@1",
+      "id": "LIA-026",
+      "version": 1,
+      "date": "2026-11-17",
+      "type": "School liaison note",
+      "excerpt": "Transport message sent to the district desk. Awaiting a reply. Assigned contact is unknown."
+    },
+    {
+      "reference": "LIA-022@1",
+      "id": "LIA-022",
+      "version": 1,
+      "date": "2026-11-16",
+      "type": "School liaison acknowledgement",
+      "excerpt": "Morgan Ellis acknowledged responsibility for school correspondence."
+    },
+    {
+      "reference": "REC-071@1",
+      "id": "REC-071",
+      "version": 1,
+      "date": "2026-11-16",
+      "type": "School records request",
+      "excerpt": "The caseworker issued the request. Receipt is pending."
+    },
+    {
+      "reference": "SUP-014@1",
+      "id": "SUP-014",
+      "version": 1,
+      "date": "2026-11-16",
+      "type": "Agreed support note",
+      "excerpt": "The agreed check-in contact was recorded. School liaison acknowledgement is pending."
+    }
+  ],
+  "handoffs": [
+    {
+      "topic": "School contact",
+      "status": "Confirmed",
+      "owner": {"name": "Morgan Ellis", "role": "School liaison"},
+      "next_evidence": null,
+      "source_references": ["LIA-022@1"]
+    },
+    {
+      "topic": "School records",
+      "status": "Requested · awaiting receipt",
+      "owner": {"name": "Riley Chen", "role": "Caseworker"},
+      "next_evidence": "School records acknowledgement or portal receipt.",
+      "source_references": ["REC-071@1"]
+    },
+    {
+      "topic": "School transport",
+      "status": "Assigned · awaiting acceptance",
+      "owner": {"name": "Taylor Rowan", "role": "Agency transport coordinator"},
+      "next_evidence": "Owner acceptance and confirmation of the transport arrangement.",
+      "source_references": ["PLC-104@2", "LIA-026@1"]
+    },
+    {
+      "topic": "Agreed education support",
+      "status": "Awaiting partner acknowledgement",
+      "owner": {"name": "Morgan Ellis", "role": "School liaison"},
+      "next_evidence": "School liaison acknowledgement of the agreed follow-up.",
+      "source_references": ["SUP-014@1"]
+    }
+  ],
+  "finding": {
+    "proposed_task": "Assign a transport follow-up owner.",
+    "rationale": "The approved move calls for follow-up, and the later note records outreach without an assigned contact.",
+    "unresolved_gap": "Who will accept the follow-up and confirm the transport arrangement?",
+    "source_references": ["PLC-104@2", "LIA-026@1"]
+  },
+  "reviewer": {"name": "Riley Chen", "role": "Caseworker and demo reviewer"},
+  "decision_history": [
+    {
+      "reviewed_at": "2026-11-17T11:15:00-06:00",
+      "reviewer": "Riley Chen",
+      "action": "Assign transport follow-up",
+      "source_references": ["PLC-104@2", "LIA-026@1"],
+      "reviewed_decision": "Assigned Taylor Rowan to follow up. Keep transport open until acceptance and arrangement confirmation are recorded.",
+      "resulting_status": "Assigned · awaiting acceptance"
+    }
+  ],
+  "export": {
+    "demo_label": "DEMO · SIMULATED DATA",
+    "format": "JSON",
+    "status": "Fictional example exported",
+    "exported_at": "2026-11-17T11:16:00-06:00"
+  }
+}
