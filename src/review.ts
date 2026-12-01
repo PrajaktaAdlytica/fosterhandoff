@@ -6,7 +6,7 @@ const missingSources = [
   { reference: 'PLC-108@1', id: 'PLC-108', version: 1, date: '2026-11-19', type: 'Approved placement change', excerpt: 'Placement change approved. Verify the school liaison contact.' },
   { reference: 'MSG-044@1', id: 'MSG-044', version: 1, date: '2026-11-20', type: 'Notification delivery record', excerpt: 'Notification to the generic school inbox was undelivered. No liaison acknowledgement is recorded.' },
 ];
-const displayDate = (date: string) => new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }).format(new Date(date));
+const displayDate = (date: string) => new Intl.DateTimeFormat('pl-PL', { month: '2-digit', day: '2-digit', year: 'numeric', timeZone: 'UTC' }).format(new Date(date));
 
 export function mountDemo(root: HTMLElement, track: (name: string, detail: string) => void) {
   let which: 'FH-104' | 'FH-108' = 'FH-104';

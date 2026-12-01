@@ -53,8 +53,8 @@ export const journey = `
     <div class="evidence-stack" data-journey-card>
       <div class="stack-head"><strong>Transport follow-up</strong>${demoLabel}</div>
       <div class="sources">
-        <article data-source-card><p class="source-meta">PLC-104 v2 <span>Nov 16, 2026</span></p><h3>Approved move</h3><p>“Continue the existing school plan. <mark>Follow up on transport responsibility.</mark>”</p></article>
-        <article data-source-card><p class="source-meta">LIA-026 v1 <span>Nov 17, 2026</span></p><h3>Liaison note</h3><p>“Transport message sent to the district desk. <mark>Assigned contact is unknown.</mark>”</p></article>
+        <article data-source-card><p class="source-meta">PLC-104 v2 <span>16.11.2026</span></p><h3>Approved move</h3><p>“Continue the existing school plan. <mark>Follow up on transport responsibility.</mark>”</p></article>
+        <article data-source-card><p class="source-meta">LIA-026 v1 <span>17.11.2026</span></p><h3>Liaison note</h3><p>“Transport message sent to the district desk. <mark>Assigned contact is unknown.</mark>”</p></article>
       </div>
       <div class="reel-connector" aria-hidden="true"><svg viewBox="0 0 500 55" preserveAspectRatio="none"><path pathLength="1" d="M124 0v12q0 12 13 12h100q13 0 13 13v18M376 0v12q0 12-13 12H263q-13 0-13 13"/></svg></div>
       <div class="suggestion" data-suggestion><span class="card-icon">${icon('link')}</span><div><p class="eyebrow">AI suggestion</p><strong>Assign a transport follow-up owner.</strong><p>Evidence linked from both dated sources.</p></div></div>

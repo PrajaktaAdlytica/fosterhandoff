@@ -25,6 +25,7 @@ const groups = {
     ['terms','Read the conditions of the concept preview.'],
   ],
   Company: [
+    ['news/gama-vc-funding','Read the funding announcement.'],
     ['about','Learn who FosterHandoff is for.'],
     ['contact','Preview the paid evaluation intake.'],
   ],

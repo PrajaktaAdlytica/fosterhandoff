@@ -2,6 +2,7 @@ import '@fontsource-variable/geist/wght.css';
 import '@fontsource/instrument-serif/latin-400.css';
 import '@fontsource/instrument-serif/latin-400-italic.css';
 import './style.css';
+import { companyContact, newsPath } from './company';
 import './surfaces.css';
 import { mountNavigation, renderNavigation } from './navigation';
 import { icon, modules } from './content';
@@ -34,9 +35,9 @@ ${path ? renderPage(path) : home}</main>
       <div class="footer-actions">${pilotButton('gold')}<a class="button glass" href="/demo/">Explore the demo</a></div>
     </div>
     <div class="footer-links">
-      <div class="footer-brand">${brand}<p>Keep school handoffs moving after an approved foster placement change.</p></div>
+      <div class="footer-brand">${brand}<p>Keep school handoffs moving after an approved foster placement change.</p>${companyContact}</div>
       <nav aria-label="Product modules"><strong>Platform</strong>${modules.map(([name])=>`<a href="${moduleHref(name)}">${name}</a>`).join('')}</nav>
-      <nav aria-label="Explore FosterHandoff"><strong>Explore</strong><a href="/#story">The Next School Day</a><a href="/demo/">Fictional walkthrough</a><a href="/use-cases/">Use cases</a></nav>
+      <nav aria-label="Explore FosterHandoff"><strong>Explore</strong><a href="${newsPath}">Company news</a><a href="/#story">The Next School Day</a><a href="/demo/">Fictional walkthrough</a><a href="/use-cases/">Use cases</a></nav>
       <nav aria-label="Evaluation resources"><strong>Evaluate</strong><a href="/pilot/">Pilot and pricing</a><a href="/pilot/#questions">Pilot questions</a><a href="/contact/">Contact</a><a href="/sign-in/">Sign in</a><a href="/trust/">Data &amp; governance</a><a href="/sources/">Research &amp; sources</a></nav>
     </div>
     <div class="footer-bottom"><span>© FosterHandoff</span><div class="footer-meta"><a href="/privacy/">Demo privacy</a><a href="/terms/">Preview terms</a><details class="footage-credits"><summary>Footage credits</summary><div><a href="https://www.pexels.com/video/boy-going-to-the-school-5184352/">Pavel Danilyuk · doorway</a><a href="https://www.pexels.com/video/a-kid-walking-with-a-back-pack-5183521/">Pavel Danilyuk · path</a><a href="https://www.pexels.com/video/empty-hallway-in-school-13008039/">Joseph Park · school corridor</a></div></details><a class="back-to-top" href="#main">Back to top <span aria-hidden="true">↑</span></a></div></div>

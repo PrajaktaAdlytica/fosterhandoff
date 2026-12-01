@@ -1,3 +1,4 @@
+import { fundingNotice } from './company';
 import { icon } from './content';
 
 const beats = [
@@ -13,6 +14,7 @@ export const opening = `
 <section class="scene hero" id="home" aria-labelledby="opening-title">
   <div class="scene-frame film-frame"><video muted playsinline preload="none" poster="${clip(portrait.matches ? 'film-poster-portrait.webp' : 'film-poster.webp')}" aria-hidden="true" width="1920" height="1080"></video></div>
   <div class="shell scene-inner"><div class="scene-copy" data-scene-copy>
+    ${fundingNotice}
     <p class="eyebrow film-kicker"><i></i>The Next School Day <span>Fictional scenario</span></p>
     <h1 id="opening-title"><span class="visually-hidden">The Next School Day</span><span aria-hidden="true" data-film-title>${beats[0].title}</span></h1>
     <p class="lede">Keep school handoffs moving after an approved foster placement change.</p>

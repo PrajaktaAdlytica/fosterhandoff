@@ -5,7 +5,7 @@ export const handoffs = [
   { name: 'Agreed support', state: 'Awaiting acknowledgement', icon: 'support', tone: 'neutral', note: 'A previously agreed check-in awaits acknowledgement.', next: 'School liaison acknowledgement' },
 ] as const;
 export const modules = [
-  ['Transition Record', 'record', 'Start with the approved move', 'Turn a dated, approved record into a checklist with a source behind each proposed task.', 'Approved placement record', 'Nov 16 · v2'],
+  ['Transition Record', 'record', 'Start with the approved move', 'Turn a dated, approved record into a checklist with a source behind each proposed task.', 'Approved placement record', '16.11 · v2'],
   ['School Continuity', 'school', 'See what the school has confirmed', 'Review school contact, records receipt, transport and agreed support in one case.', 'School contact', 'Confirmed'],
   ['Handoff Tasks', 'route', 'Give the follow-up an owner', 'Assign reviewed work and record when an agency or school partner accepts it.', 'Transport follow-up', 'Awaiting acceptance'],
   ['Continuity Review', 'review', 'Review handoffs still open', 'Inspect dated evidence, decisions and pending confirmations.', 'School handoff', 'Open for review'],
