@@ -1,0 +1,57 @@
+.portfolio-team a{color:inherit}
+.portfolio-team a:focus-visible,.portfolio-team article:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.portfolio-team{background:var(--paper);color:var(--ink);border:1px solid #0002;overflow:hidden;--display:Georgia,serif;--hot:#315348;--wash:#0001}
+.portfolio-team .layout{padding:clamp(27px,5vw,72px) clamp(16px,5vw,70px) clamp(30px,6vw,80px)}
+.portfolio-team .heading{min-width:0}
+.portfolio-team .location{color:var(--hot);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin:0 0 13px}
+.portfolio-team .heading h1{margin:0;font:var(--weight,400) clamp(34px,5.2vw,76px)/.98 var(--display);letter-spacing:-.043em;text-wrap:balance;max-width:19ch}
+.portfolio-team .intro{max-width:54ch;margin:14px 0 0;font-size:clamp(14px,1.5vw,16px);line-height:1.58}
+.portfolio-team .jump{display:inline-flex;gap:.65em;align-items:center;margin-top:21px;font-size:13px;font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.portfolio-team .jump:hover{color:var(--hot)}
+.portfolio-team .people{margin-top:clamp(23px,4vw,48px);display:grid;gap:14px;min-width:0}
+.portfolio-team .person{position:relative;display:block;min-width:0;text-decoration:none;scroll-margin-top:20px}
+.portfolio-team .portrait{position:relative;overflow:hidden;background:var(--wash)}
+.portfolio-team .portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% var(--pos,27%);transition:transform .25s ease}
+.portfolio-team .identity{min-width:0}
+.portfolio-team .identity :is(h2,h3){margin:0;font:var(--personWeight,650) clamp(19px,2.25vw,32px)/1.04 var(--personFont,system-ui);letter-spacing:-.045em}
+.portfolio-team .role,.portfolio-team .bio{line-height:1.5;margin:5px 0 0;font-size:13px}
+.portfolio-team .bio{margin-top:9px;max-width:43ch}
+.portfolio-team .person-arrow{font-size:17px;position:absolute;right:10px;top:9px;transition:transform .18s}
+.portfolio-team .person:hover .person-arrow,.portfolio-team .person:focus-visible .person-arrow{transform:translate(3px,-3px)}
+.portfolio-team .person:target{outline:2px solid var(--hot);outline-offset:4px}
+.portfolio-team.foster{--paper:#f7f3eb;--ink:#19342a;--bar:#fcf8ef;--hot:#466958;--line:#46695855;--personFont:Georgia,serif;--personWeight:400}
+.portfolio-team.foster .home{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:clamp(20px,5vw,65px);background:#e6e9dc}
+.portfolio-team.foster .people{gap:0}
+.portfolio-team.foster .home .people{margin:0}
+.portfolio-team.foster .person{display:grid;align-items:center;grid-template-columns:clamp(72px,13vw,154px) minmax(0,1fr);gap:14px;border-bottom:1px solid var(--line);padding:9px 18px 9px 0}
+.portfolio-team.foster .portrait{height:clamp(60px,8vw,113px);border-radius:5px}
+.portfolio-team.foster .home :is(h2,h3){font-size:clamp(17px,2vw,24px)}
+.portfolio-team.foster .home .person:hover .identity,.portfolio-team.foster .home .person:focus-visible .identity{transform:translateX(4px)}
+.portfolio-team.foster .identity{transition:transform .18s}
+.portfolio-team.foster .team .people{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(15px,3vw,34px)}
+.portfolio-team.foster .team .person{grid-template-columns:1fr;align-items:start;padding:0 0 14px}
+.portfolio-team.foster .team .portrait{height:clamp(165px,25vw,295px)}
+@media(max-width:700px){
+.portfolio-team.foster .home{grid-template-columns:1fr}
+.portfolio-team.foster .team .portrait{height:160px}
+}
+
+.portfolio-team{border:0;font-family:inherit;color:var(--ink)}
+.portfolio-team .layout{margin-inline:auto;max-width:1440px}
+.portfolio-team .heading{display:block;position:static;background:none;padding-inline:0}
+.portfolio-team.clause .heading{display:grid}
+.portfolio-team .heading :is(h1,h2){margin:0;padding:0;font:var(--weight,400) clamp(34px,5.2vw,76px)/.98 var(--display);letter-spacing:-.043em;text-wrap:balance;max-width:19ch}
+.portfolio-team.whistle .heading :is(h1,h2){max-width:16ch}
+.portfolio-team .intro{display:block;padding:0;background:none}
+.portfolio-team .identity{color:inherit}
+.portfolio-team .role,.portfolio-team .bio{padding:0;font-family:inherit}
+.portfolio-team .person:focus-visible,.portfolio-team a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.portfolio-team .person,.portfolio-team #meet-the-team{scroll-margin-top:110px}
+.portfolio-team .person{color:inherit}
+.portfolio-team .notice{font-size:13px;line-height:1.5}
+.portfolio-team .identity details{margin-top:10px;font-size:13px}
+.portfolio-team .identity details p{margin:6px 0}
+@media(max-width:700px){.portfolio-team.clause .heading{display:block}}
+@media(prefers-reduced-motion:reduce){.portfolio-team *{transition:none!important}}
+
+.portfolio-team.foster{--display:"Instrument Serif",Georgia,serif}

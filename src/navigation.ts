@@ -27,6 +27,7 @@ const groups = {
   Company: [
     ['news/gama-vc-funding','Read the funding announcement.'],
     ['about','Learn who FosterHandoff is for.'],
+    ['team','Meet the team.'],
     ['contact','Preview the paid evaluation intake.'],
   ],
 } satisfies Record<string, Destination[]>;

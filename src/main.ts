@@ -14,6 +14,8 @@ import { mountOpening } from './opening';
 import { mountIntake, pilotDialog } from './intake';
 import { base, moduleHref, pilotButton } from './ui';
 import routes from './routes.json';
+import teamHome from './team-home.html?raw';
+import teamPage from './team-page.html?raw';
 
 const path = location.pathname.replace(/^\/+|\/+$/g, '');
 const title = (routes as Record<string, string>)[path];
@@ -27,7 +29,7 @@ document.querySelector('#app')!.innerHTML = `
   <div class="header-actions"><a class="header-signin" href="/sign-in/"${path === 'sign-in' ? ' aria-current="page"' : ''}>Sign in</a><button class="button dark header-cta" type="button" data-pilot aria-label="Request a paid evaluation"><span>Request a paid evaluation</span><span>Request pilot</span></button><button type="button" class="icon-button menu" aria-expanded="false" aria-controls="navigation" aria-label="Open menu">${icon('menu')}</button></div>
 </div></header>
 <main id="main" tabindex="-1">
-${path ? renderPage(path) : home}</main>
+${path === 'team' ? teamPage : path ? renderPage(path) : home + teamHome}</main>
 <footer class="footer" id="contact" aria-labelledby="contact-title">
   <div class="shell">
     <div class="footer-lead">
@@ -37,13 +39,19 @@ ${path ? renderPage(path) : home}</main>
     <div class="footer-links">
       <div class="footer-brand">${brand}<p>Keep school handoffs moving after an approved foster placement change.</p>${companyContact}</div>
       <nav aria-label="Product modules"><strong>Platform</strong>${modules.map(([name])=>`<a href="${moduleHref(name)}">${name}</a>`).join('')}</nav>
-      <nav aria-label="Explore FosterHandoff"><strong>Explore</strong><a href="${newsPath}">Company news</a><a href="/#story">The Next School Day</a><a href="/demo/">Fictional walkthrough</a><a href="/use-cases/">Use cases</a></nav>
+      <nav aria-label="Explore FosterHandoff"><strong>Explore</strong><a href="${newsPath}">Company news</a><a href="/#story">The Next School Day</a><a href="/team/">Team</a><a href="/demo/">Fictional walkthrough</a><a href="/use-cases/">Use cases</a></nav>
       <nav aria-label="Evaluation resources"><strong>Evaluate</strong><a href="/pilot/">Pilot and pricing</a><a href="/pilot/#questions">Pilot questions</a><a href="/contact/">Contact</a><a href="/sign-in/">Sign in</a><a href="/trust/">Data &amp; governance</a><a href="/sources/">Research &amp; sources</a></nav>
     </div>
     <div class="footer-bottom"><span>© FosterHandoff</span><div class="footer-meta"><a href="/privacy/">Demo privacy</a><a href="/terms/">Preview terms</a><details class="footage-credits"><summary>Footage credits</summary><div><a href="https://www.pexels.com/video/boy-going-to-the-school-5184352/">Pavel Danilyuk · doorway</a><a href="https://www.pexels.com/video/a-kid-walking-with-a-back-pack-5183521/">Pavel Danilyuk · path</a><a href="https://www.pexels.com/video/empty-hallway-in-school-13008039/">Joseph Park · school corridor</a></div></details><a class="back-to-top" href="#main">Back to top <span aria-hidden="true">↑</span></a></div></div>
   </div>
 </footer>
 ${pilotDialog}`;
+
+if (path === 'team' && location.hash) {
+  const profile = document.getElementById(location.hash.slice(1));
+  profile?.focus({ preventScroll: true });
+  profile?.scrollIntoView({ block: 'start' });
+}
 
 function track(name: string, detail: string) {
   try {
